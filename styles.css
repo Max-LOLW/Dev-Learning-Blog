@@ -78,9 +78,26 @@ article:hover {
     border: 1px solid rgba(128, 128, 128, 0.5);
 }
 
+.mS1DADivOne {
+    display: flex;
+    flex-direction: row;
+}
+
 .articleTitle {
     font-weight: bolder;
     color: rgba(255, 255, 255, 1);
+    font-size: 24px;
+}
+
+.articleCategoryHastag {
+    color: rgba(255, 255, 255, 1);
+    font-size: 16px;
+}
+
+.articleCategory {
+    color: rgba(255, 255, 255, 1);
+    font-size: 14px;
+    color: rgba(0, 255, 55, 0.75);
 }
 
 .articleContent {
@@ -98,7 +115,7 @@ article:hover {
     width: max-content;
 }
 
-.container.mS1A {
+.container.mS1DADivThree {
     display: flex;
     justify-content: space-between;
     margin: 0.5rem 0 0 0;
@@ -162,6 +179,7 @@ article:hover {
 
 .pContent {
     color: rgba(160, 160, 160, 1);
+    padding-bottom: 1rem;
 }
 
 .articleForPosts {
@@ -187,4 +205,15 @@ article:hover {
     text-align: center;
     border-top: 1px solid rgba(128, 128, 128, 0.2);
     color: rgb(255, 255, 255);
+}
+
+.postArticlePage {
+    padding: 0;
+    border: none;
+    background-color: transparent;
+}
+
+.postArticlePage:hover {
+    border: none;
+    background-color: transparent;
 }
