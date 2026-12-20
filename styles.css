@@ -1,0 +1,190 @@
+/* Legend
+
+------ Color's ------
+HTML = color: rgba(0, 255, 234, 0.75); border: 1px solid rgba(0, 255, 234, 0.3);
+
+
+CSS = color: rgba(247, 0, 255, 0.75); border: 1px solid rgba(247, 0, 255, 0.3);
+
+
+JavaScript = color: rgba(0, 255, 55, 0.75); border: 1px solid rgba(0, 255, 55, 0.3);
+
+*/
+
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Ubuntu Sans Mono", monospace, sans-serif;
+}
+
+html {
+    background: #07080C;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.container.hDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 3rem;
+    text-align: center;
+    margin-right: 1rem;
+    margin-left: 1rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+    color: rgb(255, 255, 255);
+}
+
+.sectionOne {
+    display: flex;
+    flex-direction: column;
+}
+
+.container.mS1Div {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin: auto;
+    max-width: 700px;
+    border-right: 1px solid rgba(128, 128, 128, 0.2);
+    border-left: 1px solid rgba(128, 128, 128, 0.2);
+}
+
+article {
+    border: 1px solid rgba(128, 128, 128, 0.2);
+    border-radius: 0.75rem;
+    background-color: rgba(26, 26, 26, 0.5);
+    margin-right: 1rem;
+    margin-left: 1rem;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+article:hover {
+    background-color: rgba(26, 26, 26, 1);
+    border: 1px solid rgba(128, 128, 128, 0.5);
+}
+
+.articleTitle {
+    font-weight: bolder;
+    color: rgba(255, 255, 255, 1);
+}
+
+.articleContent {
+    margin: 0.5rem 0 0.5rem 0;
+    font-size: 14px;
+    font-weight: 100;
+    color: rgba(160, 160, 160, 1);
+}
+
+.aReadMoreLink {
+    font-size: 12px;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 12px;
+    width: max-content;
+}
+
+.container.mS1A {
+    display: flex;
+    justify-content: space-between;
+    margin: 0.5rem 0 0 0;
+}
+
+.articleContentTypeHTML,
+.articleContentTypeCSS,
+.articleContentTypeJS {
+    font-size: 12px;
+    font-weight: 500;
+    align-content: center;
+    border-radius: 1rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+}
+
+.articleContentTypeHTML {
+    color: rgba(0, 255, 234, 0.75);
+    border: 1px solid rgba(0, 255, 234, 0.3);
+}
+
+.articleContentTypeCSS {
+    color: rgba(247, 0, 255, 0.75);
+    border: 1px solid rgba(247, 0, 255, 0.3);
+}
+
+.articleContentTypeJS {
+    color: rgba(0, 255, 55, 0.75);
+    border: 1px solid rgba(0, 255, 55, 0.3);
+}
+
+.articleContentTypeHTML:hover {
+    color: rgba(0, 255, 234, 0.85);
+    border: 1px solid rgba(0, 255, 234, 0.5);
+}
+
+.articleContentTypeCSS:hover {
+    color: rgba(247, 0, 255, 0.85);
+    border: 1px solid rgba(247, 0, 255, 0.5);
+}
+
+.articleContentTypeJS:hover {
+    color: rgba(0, 255, 55, 0.85);
+    border: 1px solid rgba(0, 255, 55, 0.5);
+}
+
+.articleDateAndTimeOfPost {
+    font-size: 12px;
+    font-weight: 500;
+    align-content: center;
+    color: rgba(179, 179, 179, 0.500);
+}
+
+.aHomePageLink {
+    font-size: 16px;
+    color: rgb(9, 226, 215);
+    text-decoration: none;
+    font-weight: 500;
+    width: max-content;
+}
+
+.pContent {
+    color: rgba(160, 160, 160, 1);
+}
+
+.articleForPosts {
+    border: none;
+    background-color: transparent;
+    gap: 1.25rem;
+}
+
+.articleForPosts:hover {
+    border: none;
+    background-color: transparent;
+}
+
+/* -------------- Footer -------------- */
+.container.fDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 3rem;
+    margin-top: 1rem;
+    margin-right: 1rem;
+    margin-left: 1rem;
+    text-align: center;
+    border-top: 1px solid rgba(128, 128, 128, 0.2);
+    color: rgb(255, 255, 255);
+}
