@@ -10,7 +10,7 @@ html {
 }
 
 body {
-    height: 100vh;
+    height: 100dvh;
     display: flex;
     flex-direction: column;
 }
@@ -37,7 +37,28 @@ main {
 }
 /* ---------------------------- Header ---------------------------- */
 
+/* ---------------------------- Main ---------------------------- */
+.container.sectionOne {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1rem;
+    height: 100%;
+}
 
+.container.divTwoMiddleDiv {
+    width: 40rem;
+    border-left: 1px solid rgba(128, 128, 128, 0.2);
+    border-right: 1px solid rgba(128, 128, 128, 0.2);
+}
+
+.container.divOneLeftDiv, .container.divThreeRightDiv {
+    border: 1px solid rgba(128, 128, 128, 0.2);
+    width: 20rem;
+}
+
+
+/* ---------------------------- Main ---------------------------- */
 
 /* ---------------------------- Footer ---------------------------- */
 .container.fDiv {
